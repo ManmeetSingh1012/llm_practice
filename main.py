@@ -1,5 +1,5 @@
 def main():
-    print("Hello from llm-practice!")
+    print("Hello from llm-practice! ")
 
 
 if __name__ == "__main__":
